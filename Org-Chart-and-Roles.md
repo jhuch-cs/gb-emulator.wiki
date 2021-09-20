@@ -27,6 +27,6 @@ _insert image here_
 * Description: 
 * Deliverables:
 
-**James** - _Startup and Display Leader(SDL)_
+**James** - _Startup and Display Leader (SDL)_
 * Description: 
 * Deliverables:
