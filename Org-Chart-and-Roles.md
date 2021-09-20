@@ -6,27 +6,34 @@ _insert image here_
 **Stephanie** - _Project Manager_
 * Description: 
 * Deliverables:
+* Lines of communication: 
 
 **Jared** - _Architect_
 * Description: 
 * Deliverables:
+* Lines of communication: 
 
 **Chris** - _Chief Processor Understander (CPU)_
 * Description: 
 * Deliverables:
+* Lines of communication: 
 
 **Gage** - _Chief Processor Understander (CPU)_
 * Description: 
 * Deliverables:
+* Lines of communication: 
 
 **Carter** - _Main Memory Understander (MMU)_
 * Description: 
 * Deliverables:
+* Lines of communication: 
 
 **Ian** - _Primary Pixel Understander (PPU)_
 * Description: 
 * Deliverables:
+* Lines of communication: 
 
 **James** - _Startup and Display Leader (SDL)_
 * Description: 
 * Deliverables:
+* Lines of communication: 
