@@ -1,8 +1,8 @@
-##Org Chart##
+## Org Chart
 
 _insert image here_
 
-##Roles##
+## Roles
 **Stephanie** _Project Manager_
 Description: 
 Deliverables:
