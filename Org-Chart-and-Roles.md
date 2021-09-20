@@ -4,29 +4,29 @@ _insert image here_
 
 ## Roles
 **Stephanie** _Project Manager_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
 
 **Jared** _Architect_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
 
 **Chris** _Chief Processor Understander (CPU)_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
 
 **Gage** _Chief Processor Understander (CPU)_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
 
 **Carter** _Main Memory Understander (MMU)_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
 
 **Ian** _Primary Pixel Understander (PPU)_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
 
 **James** _Startup and Display Leader(SDL)_
-Description: 
-Deliverables:
+* Description: 
+* Deliverables:
