@@ -10,4 +10,4 @@ Welcome to the gb-emulator wiki!
 * James Ashdown
 
 ## Status Reports
-Link
+[[Status Reports]]
