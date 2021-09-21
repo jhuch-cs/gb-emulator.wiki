@@ -9,5 +9,8 @@ Welcome to the gb-emulator wiki!
 * Chris Kitras
 * James Ashdown
 
+## Org Chart and Roles
+[[Org Chart and Roles]]
+
 ## Status Reports
 [[Status Reports]]
