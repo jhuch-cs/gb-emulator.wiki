@@ -25,7 +25,7 @@ _insert image here_
 
 **Carter** - _Main Memory Understander (MMU)_
 * Description: Responsible for memory management between RAM, visuals, etc.
-* Deliverables: A memory management software that other parts of the system can rely on for memory access.
+* Deliverables: A memory management software that other parts of the system can rely on for memory storage and access.
 * Lines of communication: Project Manager, Architect, CPU, PPU, SDL
 
 **Ian** - _Primary Pixel Understander (PPU)_
