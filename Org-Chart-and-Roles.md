@@ -24,9 +24,9 @@ _insert image here_
 * Lines of communication: 
 
 **Carter** - _Main Memory Understander (MMU)_
-* Description: 
-* Deliverables:
-* Lines of communication: 
+* Description: Responsible for memory management between RAM, visuals, etc.
+* Deliverables: A memory management software that other parts of the system can rely on for memory access.
+* Lines of communication: Project Manager, Architect, CPU, PPU, SDL
 
 **Ian** - _Primary Pixel Understander (PPU)_
 * Description: 
