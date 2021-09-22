@@ -23,8 +23,8 @@ _insert image here_
 * Deliverables:
 * Lines of communication: 
 
-**Carter** - _Main Memory Understander (MMU)_
-* Description: Responsible for memory management between RAM, visuals, etc.
+**Carter** - _Memory Sultan_
+* Description: Responsible for Main Memory Understander (MMU), i.e. memory management between RAM, visuals, etc.
 * Deliverables: A memory management software that other parts of the system can rely on for memory storage and access.
 * Lines of communication: Project Manager, Architect, CPU, PPU, SDL
 
