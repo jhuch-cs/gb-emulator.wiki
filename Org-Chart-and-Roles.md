@@ -19,9 +19,9 @@ _insert image here_
 * Lines of communication: Project Manager, Architect, MMU, PPU.
 
 **Gage** - _Chief Processor Understander (CPU)_
-* Description: 
-* Deliverables:
-* Lines of communication: 
+* Description: Responsible for understanding and implementing the processor architecture and mechanics, along with parsing and executing assembly
+* Deliverables: CPU emulation software that will correctly read in instructions from a ROM and write to the appropriate registers.
+* Lines of communication: Project Manager, Architect, MMU, PPU.
 
 **Carter** - _Memory Sultan_
 * Description: Responsible for Main Memory Understander (MMU), i.e. memory management between RAM, visuals, etc.
