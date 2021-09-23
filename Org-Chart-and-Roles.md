@@ -4,7 +4,7 @@ _insert image here_
 
 ## Roles
 **Stephanie** - _Project Manager_
-* Description: Responsible for team member communication and logistics, writing/submitting of weekly reports, and added assistance with members that need help
+* Description: Responsible for team member communication and logistics, writing/submitting of weekly reports, and floating assistance with team members that need additional help
 * Deliverables: Turn in weekly reports
 * Lines of communication: Architect, CPU, MMU, PPU, SDL
 
