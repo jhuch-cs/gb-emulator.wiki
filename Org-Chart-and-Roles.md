@@ -13,10 +13,10 @@ _insert image here_
 * Deliverables:
 * Lines of communication: 
 
-**Chris** - _Chief Processor Understander (CPU)_
-* Description: 
-* Deliverables:
-* Lines of communication: 
+**Chris** - _Chief Processing Umpire (CPU)_
+* Description: Responsible for understanding and implementing the processor architecture and mechanics, along with parsing and executing assembly
+* Deliverables: CPU emulation software that will correctly read in instructions from a ROM and write to the appropriate registers.
+* Lines of communication: Project Manager, Architect, MMU, PPU.
 
 **Gage** - _Chief Processor Understander (CPU)_
 * Description: 
