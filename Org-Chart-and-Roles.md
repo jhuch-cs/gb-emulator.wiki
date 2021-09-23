@@ -4,9 +4,9 @@ _insert image here_
 
 ## Roles
 **Stephanie** - _Project Manager_
-* Description: 
-* Deliverables:
-* Lines of communication: 
+* Description: Responsible for team member communication and logistics, writing/submitting of weekly reports, and added assistance with members that need help
+* Deliverables: Turn in weekly reports
+* Lines of communication: Architect, CPU, MMU, PPU, SDL
 
 **Jared** - _Architect_
 * Description: 
