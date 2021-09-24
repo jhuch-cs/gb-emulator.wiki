@@ -10,7 +10,7 @@ _insert image here_
 
 **Jared** - _Architect_
 * Description: Make high-level design decisions to facilitate the work between the various sub-systems. Be a resource to team members by understanding the various sub-systems, both to help teammates solve problems and to properly review PRs.
-* Deliverables: The public interface between sub-systems. All-time code reviewer when there isn't another team member to do it.
+* Deliverables: The public interface between sub-systems. Code reviews whenever there isn't another team member to do it.
 * Lines of communication: PM (hours + key task reports), all sub-systems (design and additional help as necessary)
 
 **Chris** - _Chief Processing Umpire (CPU)_
