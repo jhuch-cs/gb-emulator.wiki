@@ -34,6 +34,6 @@ _insert image here_
 * Lines of communication: 
 
 **James** - _Startup and Display Leader (SDL)_
-* Description: 
-* Deliverables:
-* Lines of communication: 
+* Description: Responsible for providing a user interface to the emulated GB core - including filesystem access, window management, graphics rendering, and event loop.
+* Deliverables: Interactive application window, loading/saving ROMs and save files.
+* Lines of communication: Architect, MMU
