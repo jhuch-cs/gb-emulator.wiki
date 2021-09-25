@@ -29,9 +29,9 @@ _insert image here_
 * Lines of communication: Project Manager, Architect, CPU, PPU, SDL
 
 **Ian** - _Primary Pixel Understander (PPU)_
-* Description: 
-* Deliverables:
-* Lines of communication: 
+* Description: Responsible for emulating the picture processing unit, ensuring it integrates well with the MMU, CPU, and graphics rendering. 
+* Deliverables: An emulated PPU software which can read from video memory, process pixel data, and send its output to be rendered.
+* Lines of communication: Project Manager, Architect, MMU, CPU, SDL
 
 **James** - _Startup and Display Leader (SDL)_
 * Description: Responsible for providing a user interface to the emulated GB core - including filesystem access, window management, graphics rendering, and event loop.
