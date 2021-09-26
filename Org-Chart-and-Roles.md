@@ -1,6 +1,5 @@
 ## Org Chart
-
-_insert image here_
+![Org Chart](https://docs.google.com/drawings/d/1HHxwHyFF8uO8gaGS1XkSjR3Vj1dh7diPJ4PYdrlgc2E/edit?usp=sharing)
 
 ## Roles
 **Stephanie** - _Project Manager_
