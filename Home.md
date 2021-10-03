@@ -12,5 +12,8 @@ Welcome to the gb-emulator wiki!
 ## Org Chart and Roles
 [[Org Chart and Roles]]
 
+## Requirements
+[[Requirements]]
+
 ## Status Reports
 [[Status Reports]]
