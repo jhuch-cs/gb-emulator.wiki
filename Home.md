@@ -10,10 +10,10 @@ Welcome to the gb-emulator wiki!
 * James Ashdown
 
 ## Deliverables
-[[Org Chart and Roles]]
-[[Requirements]]
-[PERT and Gantt Charts](https://docs.google.com/spreadsheets/d/1KTzHpKTWQUjZT68BhkLSmCaNDo6v9CgO9afawd4D2JI/edit?usp=sharing) (Scroll down for PERT Chart)
-[Architecture and Design](https://docs.google.com/document/d/1YFPy5xg_Bw_0YG-NbfkmYYaS_goFtRVXO5XRqOCQeDM/edit?usp=sharing)
+[[Org Chart and Roles]]  
+[[Requirements]]  
+[PERT and Gantt Charts](https://docs.google.com/spreadsheets/d/1KTzHpKTWQUjZT68BhkLSmCaNDo6v9CgO9afawd4D2JI/edit?usp=sharing) (Scroll down for PERT Chart)  
+[Architecture and Design](https://docs.google.com/document/d/1YFPy5xg_Bw_0YG-NbfkmYYaS_goFtRVXO5XRqOCQeDM/edit?usp=sharing)  
 
 ## Status Reports
 [[Status Reports]]
