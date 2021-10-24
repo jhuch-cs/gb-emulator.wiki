@@ -4,3 +4,4 @@ Date | Link
 10/2   | [October 2 Status Report](https://docs.google.com/spreadsheets/d/1EjDftsA3VYfZvWQcmTXPAqkV1nUjEY1Eb3fqiOAsL0I/edit?usp=sharing) 
 10/9   | [October 9 Status Report](https://docs.google.com/spreadsheets/d/1Y5riUBTZSGJgBNCbPYxxe-r5tZKqGSO7SqwkGwayzvA/edit?usp=sharing)
 10/16  | [October 16 Status Report](https://docs.google.com/spreadsheets/d/1ds8vjtVboj1-A83VFxd_zvNi9G-U9De32MtlI-C8W9o/edit?usp=sharing)
+10/23  | [October 23 Status Report](https://docs.google.com/spreadsheets/d/1qnGmXvzu0dmZmlBmJNIHfZCkOuv0YBZeAh46SDmDpfs/edit?usp=sharing)
